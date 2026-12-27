@@ -218,4 +218,4 @@ DEPENDENCIES
   rubocop-rails (~> 2.33)
 
 BUNDLED WITH
-   2.6.9
+  4.1.4
